@@ -8,7 +8,7 @@ Sono un *vibe coder*: leggo e dirigo il codice, lo faccio scrivere a un'IA. Ques
 - Una nota a settimana in `note/`, sempre con lo stesso modello (`note/_modello.md`).
 - Nelle fasi 1–2 gli esercizi li scrivo io, senza IA. L'IA spiega un errore solo dopo 15 minuti di tentativi.
 - Ogni modulo si chiude con una prova d'uscita: se non la supero, non vado avanti.
-- Un concetto è "appreso" solo con una prova: esercizio superato o spiegazione senza appunti.
+- Un concetto è "appreso" solo con una prova generata e corretta dall'IA o da un'altra persona: esercizio superato o spiegazione senza appunti.
 
 ## Struttura
 | Percorso | Contenuto |
